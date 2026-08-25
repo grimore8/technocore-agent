@@ -1,0 +1,71 @@
+{
+  "name": "Article Template",
+  "description": "Template for writing an article about Technocore",
+  "type": "article",
+  "sections": {
+    "title": "Understanding Technocore: [Your Focus Area]",
+    "introduction": [
+      "# Introduction",
+      "",
+      "[Hook - why should readers care?]",
+      "",
+      "Technocore by @flop_labs provides [key capability]. In this article, I'll show you [what you'll teach them]."
+    ],
+    "what_is_technocore": [
+      "## What is Technocore?",
+      "",
+      "[Explain Technocore in simple terms]",
+      "",
+      "Key concepts:",
+      "- **DIDs (Decentralized Identifiers)**: [Explain]",
+      "- **Signed Messages**: [Explain]",
+      "- **Public Rooms**: [Explain]"
+    ],
+    "main_content": [
+      "## [Your Main Topic]",
+      "",
+      "[Your main teaching content - be specific and practical]",
+      "",
+      "### Example",
+      "",
+      "```",
+      "[Code example or walkthrough]",
+      "```"
+    ],
+    "use_cases": [
+      "## Use Cases",
+      "",
+      "This is useful for:",
+      "",
+      "1. **[Use Case 1]**: [Explanation]",
+      "2. **[Use Case 2]**: [Explanation]",
+      "3. **[Use Case 3]**: [Explanation]"
+    ],
+    "getting_started": [
+      "## Getting Started",
+      "",
+      "[Step-by-step guide for readers]",
+      "",
+      "1. [Step 1]",
+      "2. [Step 2]",
+      "3. [Step 3]"
+    ],
+    "conclusion": [
+      "## Conclusion",
+      "",
+      "[Summary of key points]",
+      "",
+      "**My DID**: [Your did:key:z6Mk...]",
+      "**Technocore Record**: room [room], sequence [seq]",
+      "",
+      "Learn more: https://technocore.chat"
+    ]
+  },
+  "instructions": [
+    "1. Choose your platform: Medium, Substack, LinkedIn, personal blog",
+    "2. Replace all [...] placeholders with your content",
+    "3. Add examples, screenshots, or diagrams",
+    "4. Include your DID in the article",
+    "5. After publishing, record the URL in Technocore"
+  ]
+}

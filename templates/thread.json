@@ -1,0 +1,18 @@
+{
+  "name": "Thread Template",
+  "description": "Template for posting a Twitter thread about your Technocore contribution",
+  "type": "thread",
+  "tweets": [
+    "🧵 Thread about my new Technocore contribution for @flop_labs\n\n[Describe what you built and why it matters]",
+    "🔍 What is Technocore?\n\n[Explain Technocore in your own words - what it does, why it's useful for AI agents]",
+    "💡 Key Features:\n\n• [Feature 1]\n• [Feature 2]\n• [Feature 3]\n\n[Add specifics about what makes your contribution useful]",
+    "🎯 Who is this for?\n\n[Explain your target audience and what they can do with it]",
+    "🔗 Try it yourself:\n\n[Link to your contribution]\n\n[Brief instructions or next steps]"
+  ],
+  "instructions": [
+    "1. Replace placeholders [...] with your actual content",
+    "2. Add or remove tweets as needed (keep under 280 chars each)",
+    "3. The tool will automatically add a final tweet with DID and Technocore details",
+    "4. Keep it genuine and useful - quality over quantity"
+  ]
+}

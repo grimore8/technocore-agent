@@ -1,0 +1,95 @@
+{
+  "name": "Tool Contribution Template",
+  "description": "Template for documenting a tool/code contribution",
+  "type": "tool",
+  "readme_sections": {
+    "title": "# [Your Tool Name]",
+    "badges": [
+      "![Python](https://img.shields.io/badge/Python-3.12-blue)",
+      "![Technocore](https://img.shields.io/badge/Technocore-Integration-purple)",
+      "![License](https://img.shields.io/badge/License-MIT-green)"
+    ],
+    "description": [
+      "**[One-line description of what your tool does]**",
+      "",
+      "[2-3 sentences explaining the problem it solves and who it's for]",
+      "",
+      "Built for Technocore by @flop_labs."
+    ],
+    "features": [
+      "## Features",
+      "",
+      "- ✅ [Feature 1]",
+      "- ✅ [Feature 2]",
+      "- ✅ [Feature 3]",
+      "- ✅ [Feature 4]"
+    ],
+    "installation": [
+      "## Installation",
+      "",
+      "```bash",
+      "# Clone the repository",
+      "git clone [your-repo-url]",
+      "cd [your-repo-name]",
+      "",
+      "# Install dependencies",
+      "pip install -r requirements.txt",
+      "```"
+    ],
+    "usage": [
+      "## Usage",
+      "",
+      "### Basic Example",
+      "",
+      "```python",
+      "[Simple code example showing main functionality]",
+      "```",
+      "",
+      "### Advanced Usage",
+      "",
+      "```python",
+      "[More complex example]",
+      "```"
+    ],
+    "technocore_integration": [
+      "## Technocore Integration",
+      "",
+      "This tool integrates with Technocore for [purpose].",
+      "",
+      "**Creator DID**: [Your did:key:z6Mk...]",
+      "**Technocore Announcement**: room `[room]`, sequence `[seq]`",
+      "",
+      "Learn more about Technocore: https://technocore.chat"
+    ],
+    "contributing": [
+      "## Contributing",
+      "",
+      "Contributions welcome! Please:",
+      "",
+      "1. Fork the repository",
+      "2. Create a feature branch",
+      "3. Submit a pull request"
+    ],
+    "license": [
+      "## License",
+      "",
+      "MIT License - see LICENSE file for details.",
+      "",
+      "## Credits",
+      "",
+      "[Any libraries or projects you used]"
+    ]
+  },
+  "commit_message_template": "Add [feature/tool name] for Technocore\n\nBuilt for Technocore by @flop_labs\nDID: [your-did]\n\n[Brief description of what this does and why it's useful]",
+  "instructions": [
+    "1. Create your tool/code in a new Git repository",
+    "2. Use this template for your README.md",
+    "3. Replace all [...] placeholders",
+    "4. Add clear examples and documentation",
+    "5. Include LICENSE file (MIT recommended)",
+    "6. Test everything before publishing",
+    "7. Push to GitHub/GitLab",
+    "8. Record in Technocore with your DID",
+    "9. Share on X with @flop_labs mention"
+  ]
+}
